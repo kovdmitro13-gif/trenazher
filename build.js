@@ -43,7 +43,8 @@ const LESSONS=[{dir:'input',file:'lesson-input.js',title:'input() і типи д
   {dir:'tsykl-if-pr',file:'lesson-tsykl-if-pr.js',title:'Цикл і розгалуження: знайди помилку, допиши, напиши сам',klass:'10-І, Python',python:true},
   {dir:'diagramy',file:'lesson-diagramy.js',title:'Діаграми й дашборд: яка діаграма для якого питання',klass:'10-Ф, 10-М'},
   {dir:'infografika',file:'lesson-infografika.js',title:'Інфографіка: перевір діаграму й порахуй свій бізнес',klass:'10-Ф, 10-М'},
-  {dir:'gif',file:'lesson-gif.js',title:'Бренд «Випуск 2027»: GIF-анімація в Photopea',klass:'11-Ф, 11-М'}];
+  {dir:'gif',file:'lesson-gif.js',title:'Бренд «Випуск 2027»: GIF-анімація в Photopea',klass:'11-Ф, 11-М'},
+  {dir:'retush',file:'lesson-retush.js',title:'Бренд «Випуск 2027»: ретуш і корекція фото',klass:'11-Ф, 11-М'}];
 for(const L of LESSONS){ L.lessons=PRYV.lessons[L.dir]; if(!L.lessons) throw new Error(`${L.dir}: немає уроків теми в приймач/уроки-тем.json`); }
 fs.writeFileSync('app.css',css); fs.writeFileSync('app.js',app); fs.writeFileSync('sheet.js',sheet); fs.writeFileSync('spilne.js',spilne); fs.writeFileSync('.nojekyll','');
 for(const L of LESSONS){ fs.mkdirSync(''+L.dir,{recursive:true});
